@@ -23,8 +23,8 @@ No requiere dependencias externas.
 ## Ejecucion
 
 ```bash
-git clone https://github.com/alexanderhuth98/Programacion-avanzada.git
-cd Programacion-avanzada
+git clone https://github.com/alexanderhuth98/Academicos.git
+cd Academicos/programacion-avanzada
 python main.py
 ```
 

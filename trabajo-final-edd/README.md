@@ -29,8 +29,8 @@ El proyecto aplica arboles y grafos a un sistema de consola para gestionar pacie
 ## Ejecucion
 
 ```bash
-git clone https://github.com/alexanderhuth98/trabajo_final_edd.git
-cd trabajo_final_edd
+git clone https://github.com/alexanderhuth98/Academicos.git
+cd Academicos/trabajo-final-edd
 python src/main.py
 ```
 
